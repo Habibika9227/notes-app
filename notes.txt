@@ -6,3 +6,4 @@ my Notes:
 === Notes ===
 1.learn git deeply
 >>>>>>> feature/new-format
+--- end of note --- 
