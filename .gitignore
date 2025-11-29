@@ -1,0 +1,5 @@
+secret.txt
+temp/
+logs
+logs/debug.logs
+*.logs
