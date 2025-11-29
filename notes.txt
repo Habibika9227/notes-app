@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 my Notes:
 - Learn Git deeply
 - practice daily
+=======
+=== Notes ===
+1.learn git deeply
+>>>>>>> feature/new-format
