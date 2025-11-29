@@ -1,1 +1,2 @@
-notes 1: Learn git deeply
+=== Notes ===
+1.learn git deeply
